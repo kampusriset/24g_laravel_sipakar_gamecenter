@@ -1,6 +1,6 @@
 # Sistem Pakar Game Center
 
-Kelompok Baik
+**Kelompok Baik**
 
 | No | Nama | NIM |
 |----|------|-----|
