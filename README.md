@@ -1,98 +1,98 @@
-# Sistem Pakar Game Center
+# Gaming Center - Sistem Pakar Rekomendasi Komputer Gaming
+
+## Kelompok
 
 **Kelompok Baik**
 
 | No | Nama | NIM |
-|----|------|-----|
+|----|-------------------------|------------|
 | 1 | Muhammad Hanif Hakam | 2413010697 |
 | 2 | Naufal Arya Pradana | 2413010689 |
 | 3 | Ahnaf Fauzaan | 2413010691 |
-## 
+
+---
 
 ## Deskripsi
 
-Sistem Pakar Game Center merupakan aplikasi berbasis web yang dikembangkan menggunakan framework Laravel. Website ini bertujuan untuk membantu pengguna dalam menentukan game center yang sesuai dengan kebutuhan dan preferensi mereka berdasarkan kriteria tertentu.
+Gaming Center merupakan aplikasi berbasis web yang dikembangkan menggunakan framework Laravel untuk membantu pengguna memperoleh rekomendasi komputer gaming yang sesuai dengan kebutuhan. Sistem ini menerapkan metode **Forward Chaining** dan **Certainty Factor** dalam menganalisis kebutuhan pengguna berdasarkan aktivitas yang dipilih, tingkat anggaran, serta preferensi penggunaan komputer. Hasil analisis disajikan dalam bentuk rekomendasi spesifikasi komputer beserta tingkat kecocokannya sehingga dapat membantu pengguna dalam menentukan pilihan yang tepat.
 
-Melalui sistem ini, pengguna dapat memperoleh rekomendasi game center secara lebih cepat, mudah, dan objektif dengan memanfaatkan metode pengambilan keputusan yang diterapkan pada sistem.
+Selain menyediakan fitur rekomendasi, aplikasi juga dilengkapi dengan sistem autentikasi pengguna, dashboard pelanggan, riwayat pembayaran, serta dashboard administrator untuk mengelola data komputer, pelanggan, karyawan, pembayaran, dan pengajuan rekomendasi.
+
+---
 
 ## Fitur Utama
 
-- Login dan autentikasi pengguna.
-- Dashboard administrator.
-- Pengelolaan data game center.
-- Pengelolaan data kriteria.
-- Pengelolaan data alternatif.
-- Proses perhitungan dan rekomendasi.
-- Menampilkan hasil rekomendasi.
-- Laporan data.
+### Pengguna
+
+- Landing Page
+- Login dan Registrasi (Google Authentication)
+- Dashboard Pelanggan
+- AI Rekomendasi Komputer
+- Hasil Rekomendasi Komputer
+- Pengajuan Rekomendasi
+- Profil Pengguna
+- Riwayat Pembayaran
+
+### Administrator
+
+- Dashboard Admin
+- Manajemen Data PC
+- Manajemen Pelanggan
+- Manajemen Karyawan
+- Manajemen Pembayaran
+- Manajemen Rekomendasi AI
+- Reporting
+
+---
+
+## Metode Sistem Pakar
+
+- Forward Chaining
+- Certainty Factor
+
+---
 
 ## Teknologi yang Digunakan
 
 - Laravel
 - PHP
 - MySQL
-- Bootstrap / Tailwind CSS
+- Tailwind CSS
+- Livewire
 - JavaScript
-- HTML & CSS
+
+---
 
 ## Cara Menjalankan Project
 
-1. Clone repository
-
 ```bash
 git clone https://github.com/kampusriset/24g_laravel_sipakar_gamecenter.git
-```
 
-2. Masuk ke folder project
-
-```bash
 cd 24g_laravel_sipakar_gamecenter
-```
 
-3. Install dependency
-
-```bash
 composer install
-```
 
-4. Install dependency frontend
-
-```bash
 npm install
-```
 
-5. Salin file environment
-
-```bash
 cp .env.example .env
-```
 
-6. Generate application key
-
-```bash
 php artisan key:generate
-```
 
-7. Atur konfigurasi database pada file `.env`.
-
-8. Jalankan migrasi database
-
-```bash
 php artisan migrate
-```
 
-9. Jalankan server
-
-```bash
 php artisan serve
 ```
 
-Aplikasi dapat diakses melalui:
+Buka aplikasi melalui browser:
 
 ```
 http://127.0.0.1:8000
 ```
 
-## Pengembang
+---
 
-Project ini dikembangkan sebagai tugas mata kuliah menggunakan Framework Laravel.
+## Mata Kuliah
+
+Pemrograman Web
+
+STMIK AMIKOM Surakarta
