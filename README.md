@@ -1,5 +1,13 @@
 # Sistem Pakar Game Center
 
+## Kelompok Baik
+
+| No | Nama | NIM |
+|----|------|-----|
+| 1 | Muhammad Hanif Hakam | 2413010697 |
+| 2 | Naufal Arya Pradana | 2413010689 |
+| 3 | Ahnaf Fauzaan | 2413010691 |
+
 ## Deskripsi
 
 Sistem Pakar Game Center merupakan aplikasi berbasis web yang dikembangkan menggunakan framework Laravel. Website ini bertujuan untuk membantu pengguna dalam menentukan game center yang sesuai dengan kebutuhan dan preferensi mereka berdasarkan kriteria tertentu.
